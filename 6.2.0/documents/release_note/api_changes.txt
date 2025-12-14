@@ -1,0 +1,378 @@
+API changes, most recent first
+
+4.9.3.01
+  1. g2_define.h
+    1) appended struct
+      - G2POINT_F
+  2. g2_define_live.h
+    1) appended struct
+      - G2LIVE_RDS_REMOTE_CONTROL_KEYBOARD
+      - G2LIVE_RDS_REMOTE_CONTROL_KEYBOARD_LIST
+      - G2LIVE_RDS_REMOTE_CONTROL_MOUSE
+      - G2LIVE_RDS_REMOTE_CONTROL_MOUSE_LIST
+      - G2LIVE_RDS_REMOTE_CONTROL_MOUSE_MOVE_TO_ORGIN_REQUEST
+      - G2LIVE_RDS_REMOTE_CONTROL_MOUSE_MOVE_TO_ORGIN_RESPONSE
+      - G2LIVE_RDS_REMOTE_CONTROL_REQUEST
+      - G2LIVE_RDS_REMOTE_CONTROL_RESPONSE
+      - G2LIVE_RDS_REMOTE_FUNCTIONS
+  3. g2_define_product.h
+    1) modified struct
+      + G2_PRODUCT_INFO_CAPS::IP_CAMERA
+        - appended 'bool rds'
+  4. g2_define_watch.h
+    1) appended callback
+      - G2WATCH_CALLBACK::on_receive_rds_remote_control
+  5. g2_watch.h
+    1) appended api
+      - g2_watch_send_rds_control_request
+      - g2_watch_send_rds_control_mouse_move_to_origin_request
+      - g2_watch_send_rds_control_mouse
+      - g2_watch_send_rds_control_mouse_list
+      - g2_watch_send_rds_control_keyboard
+      - g2_watch_send_rds_control_keyboard_list
+      - g2_watch_get_rds_remote_control_supported_funtions
+      - g2_watch_is_enable_rds_control
+      - g2_watch_is_rds
+
+4.9.1.01
+  1. g2_define_decoder.h
+    1) modified struct
+      + G2DECODER_VIDEO_PARAM_V3
+        - appended 'unsigned char* _buf_filter'
+        - appended 'unsigned int _buf_filter_len'
+
+4.8.0.01
+  1. g2_define.h
+    1) appended struct
+      - G2EVENT_ANPR
+    2) modified struct
+      + G2EVENT
+        - appended enum 'TYPE::OBJECT_DETECTION_ON'
+        - appended enum 'TYPE::OBJECT_DETECTION_OFF'
+        - appended enum 'TYPE::IGNORED_OBJECT_DETECTION_ON'
+        - appended enum 'INFO_TYPE::INFO_TYPE_ANPR'
+        - appended 'G2EVENT_ANPR _anpr'
+
+  2. g2_define_admin.h
+    1) modified struct
+      - changed enum 'G2LAYOUT::LAYOUT_32h1_v2' into 'G2LAYOUT::LAYOUT_32p1'
+
+  3. g2_define_product.h
+    1) appended struct
+      - G2_PRODUCT_INFO_CAPS::ANPR_SUPPORT
+
+4.5.0.02
+  1. g2_foundation.h
+    1) modified api
+      - from 'g2_time_from_utc' to 'g2_time_from_utc32'
+
+4.5.0.01
+  1. g2_admin.h
+    1) appended api
+      - g2_admin_get_service_version
+      - g2_admin_enum_group_guid_from_device_guid
+  2. g2_decoder.h
+    1) appended api
+      - g2_decoder_video_decompress_v3
+      - g2_decoder_picture_buf_len
+      - g2_decoder_picture_fill
+      - g2_decoder_picture_scale
+  3. g2_define.h
+    1) modified struct
+      + G2FRAME
+        - appended enum 'TYPE::X2_FRAME'
+      + G2NETWORK_INFO
+        - appended enum 'PORT_TYPE::VNC_PORT'
+      + G2DEVICE_STATUS
+        - changed enum value 'CONST_DATA::NUM_UNITS_MAX' from '64' to '68'
+        - appended enum 'PTZ_FUNCTION::PTZ_FUNC_RELATIVE_MOVE_IDIS'
+      + G2DEVICE_STATUS_IP_CAMERA_INFO
+        - appended enum type 'REGION_COMPOSITION'
+        - appended struct 'DEWARPING_DETAIL'
+        - appended 'DEWARPING_DETAIL _dewarping_detail'
+      + G2EVENT
+        - appended enum 'TYPE::PIR_ON'
+        - appended enum 'TYPE::PIR_OFF'
+        - appended enum 'TYPE::IGNORED_PIR_ON'
+        - appended enum 'TYPE::VA_PEOPLE_COUNT_SETUP_CHANGED'
+        - appended enum 'TYPE::VA_PEOPLE_COUNT_IN'
+        - appended enum 'TYPE::VA_PEOPLE_COUNT_OUT'
+        - appended enum 'TYPE::VA_QUEUE_MAX_OBJECT_EXCEED_ON'
+        - appended enum 'TYPE::VA_QUEUE_MAX_OBJECT_EXCEED_OFF'
+        - appended enum 'TYPE::VA_QUEUE_MAX_WAIT_TIME_EXCEED_ON'
+        - appended enum 'TYPE::VA_QUEUE_MAX_WAIT_TIME_EXCEED_OFF'
+        - appended enum 'TYPE::VA_INIT'
+        - appended enum 'TYPE::VA_LOSS_ON'
+        - appended enum 'TYPE::VA_LOSS_OFF'
+        - appended enum 'TYPE::ANPR_ON'
+        - appended enum 'TYPE::ANPR_OFF'
+      + G2EVENT_INFO
+        - appended enum 'TYPE_LEVEL2::L2_VA_EVENT_BEGIN'
+        - appended enum 'TYPE_LEVEL2::L2_VA_PEOPLE_COUNT_SETUP_CHANGED'
+        - appended enum 'TYPE_LEVEL2::L2_VA_PEOPLE_COUNT_IN'
+        - appended enum 'TYPE_LEVEL2::L2_VA_PEOPLE_COUNT_OUT'
+        - appended enum 'TYPE_LEVEL2::L2_VA_QUEUE_MAX_OBJECT_EXCEED_ON'
+        - appended enum 'TYPE_LEVEL2::L2_VA_QUEUE_MAX_OBJECT_EXCEED_OFF'
+        - appended enum 'TYPE_LEVEL2::L2_VA_QUEUE_MAX_WAIT_TIME_EXCEED_ON'
+        - appended enum 'TYPE_LEVEL2::L2_VA_QUEUE_MAX_WAIT_TIME_EXCEED_OFF'
+        - appended enum 'TYPE_LEVEL2::L2_VA_INIT'
+        - appended enum 'TYPE_LEVEL2::L2_VA_LOSS_ON'
+        - appended enum 'TYPE_LEVEL2::L2_VA_LOSS_OFF'
+        - appended enum 'TYPE_LEVEL2::L2_VA_EVENT_END'
+        - appended enum 'TYPE_LEVEL2::L2_PIR_EVENT_BEGIN'
+        - appended enum 'TYPE_LEVEL2::L2_PIR_ON'
+        - appended enum 'TYPE_LEVEL2::L2_PIR_OFF'
+        - appended enum 'TYPE_LEVEL2::L2_PIR_IGNORED_PIR_ON'
+        - appended enum 'TYPE_LEVEL2::L2_PIR_EVENT_END'
+        - appended enum 'TYPE_LEVEL2::L2_ANPR_EVENT_BEGIN'
+        - appended enum 'TYPE_LEVEL2::L2_ANPR_ON'
+        - appended enum 'TYPE_LEVEL2::L2_ANPR_OFF'
+        - appended enum 'TYPE_LEVEL2::L2_ANPR_EVENT_END'
+    2) appended struct
+      - G2FISHEYE_CONTROL
+      - G2PICTURE
+  4. g2_define_admin.h
+    1) appended callback
+      - G2ADMIN_CALLBACK::on_receive_device_modify_list
+      - G2ADMIN_CALLBACK::on_receive_streaming_device_in_charge
+    2) appended struct
+      - G2SERVICE_VERSION
+      - G2SERVICE_CHARGE_INFO
+  5. g2_define_decoder.h
+    1) appended struct
+      - G2DECODER_VIDEO_COLOR_SPACE
+      - G2DECODER_VIDEO_COLOR_RANGE
+      - G2DECODER_VIDEO_RESULT_V3
+      - G2DECODER_VIDEO_PARAM_V3
+    2) modified struct
+      + G2DECODER_VIDEO_RESULT
+        - appended enum 'RESULT_TYPE::SKIPPED_FRAME'
+        - appended enum 'RESULT_TYPE::NEEDS_REINIT'
+  6. g2_define_live.h
+    1) appended callback
+      - G2LIVE_CALLBACK::on_receive_audio_data
+    2) modified struct
+      + G2LIVE_CAMERA_STATUS
+        - appended enum 'PTZ_FUNCTION::PTZ_FUNC_RELATIVE_MOVE_IDIS'
+  7. g2_define_play.h
+    1) appended callback
+      - G2PLAY_CALLBACK::on_get_frame_buf_status
+  8. g2_define_rtp.h
+    1) appended callback
+      - G2RTP_CALLBACK::on_receive_audio_data
+  9. g2_define_search_g2.h
+    1) modified struct
+      + G2SEARCH_G2_SOLE_PLAYER_OPTIONS
+        - appended 'unsigned int _anpr_load_mask'
+        - appended 'unsigned int _anpr_load_tolerance'
+        - appended 'unsigned int _key_lookup_min_threshold_for_move_to'
+        - appended 'unsigned int _key_lookup_max_threshold_for_move_to'
+        - appended 'unsigned int _key_lookup_threshold_for_backward_play'
+        - appended 'unsigned int _key_skip_interval'
+        - appended 'unsigned char _key_frame_only_type'
+  10. g2_define_status.h
+    1) modified struct
+      + G2STATUS_LOG
+        - appended enum 'G1_SYSTEM_LOG::SYSTEM_LOG_LOCAL_SELF_DIAGNOSIS_SUCCESS'
+        - appended enum 'G1_SYSTEM_LOG::SYSTEM_LOG_LOCAL_SELF_DIAGNOSIS_FAIL'
+        - appended enum 'G1_SYSTEM_LOG::SYSTEM_LOG_REMOTE_SELF_DIAGNOSIS_SUCCESS'
+        - appended enum 'G1_SYSTEM_LOG::SYSTEM_LOG_REMOTE_SELF_DIAGNOSIS_FAIL'
+        - appended enum 'G1_SYSTEM_LOG::SYSTEM_LOG_LOCAL_FAILOVER_SUCCESS'
+        - appended enum 'G1_SYSTEM_LOG::SYSTEM_LOG_LOCAL_FAILOVER_FAIL'
+        - appended enum 'G1_SYSTEM_LOG::SYSTEM_LOG_REMOTE_FAILOVER_SUCCESS'
+        - appended enum 'G1_SYSTEM_LOG::SYSTEM_LOG_REMOTE_FAILOVER_FAIL'
+        - appended enum 'G1_SYSTEM_LOG::SYSTEM_LOG_BEEP_ON'
+        - appended enum 'G1_SYSTEM_LOG::SYSTEM_LOG_BEEP_OFF'
+        - appended enum 'G1_SYSTEM_LOG::SYSTEM_LOG_ONLINE_UPGRADE_FOUND'
+        - appended enum 'G1_SYSTEM_LOG::SYSTEM_LOG_ONLINE_UPGRADE_SUCCESS'
+        - appended enum 'G1_SYSTEM_LOG::SYSTEM_LOG_ONLINE_UPGRADE_FAIL'
+        - appended enum 'G1_SYSTEM_LOG::SYSTEM_LOG_REDUNDANT_POWER_FAILURE'
+        - appended enum 'G1_SYSTEM_LOG::SYSTEM_LOG_RAID_BROKEN'
+        - appended enum 'G1_SYSTEM_LOG::SYSTEM_LOG_RAID_DEGRADE'
+        - appended enum 'G1_SYSTEM_LOG::SYSTEM_LOG_HEATER_OFF'
+  11. g2_define_user.h
+    1) modified struct
+      + G2USER_AUTHORITY
+        - appended enum 'TYPE::AUTHORITY_SEARCH_PANIC_RECORDING'
+        - appended enum 'TYPE::AUTHORITY_SEARCH_AUDIO'
+  12. g2_define_watch.h
+    1) appended callback
+      - G2WATCH_CALLBACK::on_receive_audio_data
+  13. g2_live.h
+    1) appended api
+      - g2_live_send_command_control_ptz_IDIS
+      - g2_live_send_fish_eye_control
+      - g2_live_get_status_ip_camera_info
+      - g2_live_is_enable_audio_device_record
+  14. g2_main.h
+    1) appended api
+      - g2_main_options_live_audio_in_load_audio_data
+  15. g2_watch.h
+    1) appended api
+      - g2_watch_set_camera_stream_set_onetime
+      - g2_watch_send_fish_eye_control
+
+4.3.0.01
+  1. g2_admin.h
+    1) removed api
+      - g2_admin_enum_group_guid_from_device_guid
+  2. g2_define_play.h
+    1) removed callback
+      - G2PLAY_CALLBACK::on_get_frame_buf_status
+  3. g2_define_user.h
+    1) modified struct
+      + G2USER_AUTHORITY
+        - removed enum 'TYPE::AUTHORITY_SEARCH_PANIC_RECORDING'
+        - removed enum 'TYPE::AUTHORITY_SEARCH_AUDIO'
+  4. g2_define_watch.h
+    1) removed api
+      - g2_watch_set_camera_stream_set_ontime
+
+4.1.6.01
+  1. g2_admin.h
+    1) appended api
+      - g2_admin_enum_group_guid_from_device_guid
+
+4.1.5.01
+  1. g2_define_play.h
+    1) appended callback
+      - G2PLAY_CALLBACK::on_get_frame_buf_status
+  2. g2_define_product.h
+    1) modified struct
+      + CODEC_INFO_VIDEO
+        - appended enum 'TYPE::HEVC'
+  3. g2_define_user.h
+    1) modified struct
+      + G2USER_AUTHORITY
+        - appended enum 'TYPE::AUTHORITY_SEARCH_PANIC_RECORDING'
+        - appended enum 'TYPE::AUTHORITY_SEARCH_AUDIO'
+  4. g2_watch.h
+    1) appended api
+      - g2_watch_set_camera_stream_set_ontime
+
+4.1.4.01
+  1. g2_decoder.h
+    1) appended api
+      - g2_img_resize_8u_v2
+  2. g2_define.h
+    1) modified struct
+      + G2FRAME::EXTRA_TYPE
+        - appended 'int _required_key_frame'
+  3. g2_define_search_g2.h
+    1) modified struct
+      + G2SEARCH_G2_OPTIONS_PLAYER
+        - appended 'int _key_lookup_min_threshold_for_move_to'
+        - appended 'int _key_lookup_max_threshold_for_move_to'
+        - appended 'int _key_lookup_threshold_for_backward_play'
+
+4.1.3.01
+  1. g2_define.h
+    1) modified struct
+      + G2EVENT_DISK
+        - appended enum 'DISK_TYPE::DISK_TYPE_CAMERA_SD_CARD'
+
+4.1.2.01
+  1. g2_define.h
+    1) modified struct
+      + G2INSTANT_RECORDING_CHANNEL_STATUS
+        - changed '_storage_groupId' into '_storage_group_id'
+  2. g2_define_live.h
+    1) appended callback
+      - G2LIVE_CALLBACK::on_receive_command_result_control_color_status
+      - G2LIVE_CALLBACK::on_receive_command_result_control_color
+      - G2LIVE_CALLBACK::on_receive_command_result_control_ptz_status
+      - G2LIVE_CALLBACK::on_receive_command_result_control_ptz
+    2) appended struct
+      - G2LIVE_PARAM_COMMAND_CONTROL_COLOR_STATUS
+      - G2LIVE_PARAM_COMMAND_CONTROL_COLOR_RESULT
+      - G2LIVE_PARAM_COMMAND_CONTROL_PTZ_STATUS
+      - G2LIVE_PARAM_COMMAND_CONTROL_PTZ_RESULT
+  3. g2_define_user.h
+    1) modified struct
+      + G2USER_AUTHORITY
+        - appended enum 'TYPE::AUTHORITY_LIVE_COLOR_CONTROL'
+  4. g2_live.h
+    1) appended api
+      - g2_live_send_command_control_color
+      - g2_live_send_command_control_color_status
+      - g2_live_send_command_control_ptz
+      - g2_live_send_command_control_ptz_status
+      - g2_live_get_status_ptz_function
+      - g2_live_get_status_command_control_color
+      - g2_live_is_enable_command_control_ptz
+      - g2_live_is_enable_command_control_color
+  5. g2_monitor.h
+    1) modified api
+      - g2_monitor_request_update_device_list_interest_for_status
+      - g2_monitor_request_update_device_list_interest_for_health
+  4. g2_user.h
+    1) appended api
+      - g2_user_get_string_peer_version
+
+2016-09-01 g2_watch.cs
+ * removed protocol method related to legacy set_camera_list command
+    g2_watch_set_camera_list
+    g2_watch_set_camera_list_refresh
+
+2016-05-31 g2_monitor.cs
+ * append protecol method about device list command
+    g2_monitor_set_device_list_interest_for_status
+    g2_monitor_set_device_list_interest_for_health
+    g2_monitor_request_update_device_list_interest_for_status
+    g2_monitor_request_update_device_list_interest_for_health
+ * remove protecol method about Legacy request device status command
+    g2_monitor_request_append_device_health
+    g2_monitor_request_remove_device_health
+    g2_monitor_request_append_device_status
+    g2_monitor_request_remove_device_status
+
+2015-03-23 g2_watch.cs
+ * append protecol method about PTZ Relative control command
+    g2_watch_send_command_control_ptz_status_relative
+    g2_watch_is_enable_command_control_ptz_relative
+
+2014-12-8 g2_watch.cs
+  * append protocol method about Network Alarm
+    g2_watch_send_network_alarm_info
+    on_receive_network_alarm_result
+
+2014-12-8 g2_define_live.cs
+  * append G2LIVE_NETWORK_ALARM_INFO, G2LIVE_NETWORK_ALARM_RESULT for Network Alarm control
+
+2014-12-05 g2_define.cs
+  * append _g2event structure to G2EVENT.G2EVENT_RAS.
+  * append G2EVENT.INFO_TYPE to identity additional information for event.
+  * append event type constant value and G2EVENT_NETWORK_ALARM about Network Alarm.
+
+2014-11-07 g2_define.cs
+  * append _title field and is_on boolean property to G2DEVICE_STATUS_STREAM_INFO.
+2014-10-24 g2_define.cs
+  * append _ing_AF (operating auto-focusing) and _zoom (current zoom value of camera) field to G2FRAME.VIDEO_INFO.
+2014-10-20 g2_define.cs
+  * append G2CONNECT_OPTIONS parameter to connect method
+  * name change (for interface consistent)
+    G2FRAME.INDEX_TYPE._pure_size attribute name change to _plain_size.
+
+2014-10-06 g2_search_g2.cs
+  * append load_adjacent_frame boolean parameter to request_goto_time_first_of, request_spot_list.
+
+2014-09-19 g2_define.cs g2_define_product.cs, g2_define_monitor.cs, g2_define_search_g2.cs
+           g2_foundation.cs
+  * Implementaton and status information for Network Alarm-In device
+    append alarm_in_network_description and alarm_in_network array to G2DEVICE_STATUS.
+    append count_alarm_in_network and count_alarm_out network to G2_PRODUCT_INFO_CAPS.DEVICE.
+    append alarm_in_network array to G2MONITORING_DEVICE_STATUS.
+
+  * name change (for interface consistent)
+    G2SEARCH_G2_EVENT_SEARCH_OPTIONS.netwark_event change to "alarm_in_network".
+    g2_event_info_is_network_alarm() change to "g2_event_info_is_alarm_network".
+    G2EVENT_INFO.is_event_network_alarm() change to "is_event_alarm_network".
+    G2SEARCH_G2_EVENT_SEARCH_OPTIONS.netwark_event change to "alarm_in_network".
+
+2014-06-24 g2_define_decoder.cs
+    G2DECODER_VIDEO_PARAM(_V2) _channel attribute rename to "_decoder_id". (because channel term is ambiguous)
+
+2014-06-23 g2_define.cs, g2_define_monitor.cs
+  * For some products, the number of devices that are more than 32.
+    G2MONITORING_DEVICE_STATUS.NUM_UNITS_MAX constant value change to 64.
+    append NUM_UNITS_MAX definition to G2DEVICE_STATUS.

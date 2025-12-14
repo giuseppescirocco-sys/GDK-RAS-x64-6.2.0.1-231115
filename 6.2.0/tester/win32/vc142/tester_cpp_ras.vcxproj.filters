@@ -1,0 +1,729 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="connective">
+      <UniqueIdentifier>{928f5466-d366-40fc-8d85-b0727084b048}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="panel">
+      <UniqueIdentifier>{51e365c4-fcee-4985-a307-58b29e7a560b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="panel\controller">
+      <UniqueIdentifier>{56a65182-fcbc-432d-8751-31b4a54ad192}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="screen">
+      <UniqueIdentifier>{e33f7b28-67f1-4f02-ad37-e93242292783}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="screen\painter">
+      <UniqueIdentifier>{5bb02f7d-6032-4fb1-876d-5345eaa23941}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="screen\frame_buffer">
+      <UniqueIdentifier>{9422922f-dba9-4acc-a902-e9fab99043e3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="screen\text_in">
+      <UniqueIdentifier>{17b2156c-854a-4dc7-ad52-0bdb657350d9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="control">
+      <UniqueIdentifier>{dac7e18c-e13a-47ac-bd5b-5d3817e5ee7f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="control\ptz">
+      <UniqueIdentifier>{469a09e1-67f2-4e66-b183-af7af5c2325a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="control\play">
+      <UniqueIdentifier>{37128545-6115-47bf-aecb-994fdd536deb}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="control\play\listener">
+      <UniqueIdentifier>{372a9243-a672-406b-8568-b0eb338aac6c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="control\event">
+      <UniqueIdentifier>{eaeb2614-cb0b-433b-8323-a4b108605583}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="control\status">
+      <UniqueIdentifier>{1f1be46e-caf3-4593-a4d7-52bfdb1365ae}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="common">
+      <UniqueIdentifier>{b830fc07-c9db-4ef1-ad45-edfa3a789a41}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="search">
+      <UniqueIdentifier>{6a283528-76b8-4881-b054-648702f2295d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="device">
+      <UniqueIdentifier>{938d7305-bbbb-4b37-b69d-3e29baae6a5d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="res">
+      <UniqueIdentifier>{0264caa4-e439-425b-8b72-74f21e07c068}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="GDK">
+      <UniqueIdentifier>{30d17c4e-81f6-4fa2-a65d-e5ec9a330e3f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="GDK\include">
+      <UniqueIdentifier>{4fccaccc-d732-480e-a236-07b85f71ea59}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="GDK\sampler">
+      <UniqueIdentifier>{e66f6997-8542-415d-a483-619b52410a6e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="GDK\sampler\foundation">
+      <UniqueIdentifier>{864c010c-8dd4-4c3a-82e3-085d466e6353}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="..\connective\connective_audio.cpp">
+      <Filter>connective</Filter>
+    </ClCompile>
+    <ClCompile Include="..\connective\connective_camera_list.cpp">
+      <Filter>connective</Filter>
+    </ClCompile>
+    <ClCompile Include="..\connective\connective_connection.cpp">
+      <Filter>connective</Filter>
+    </ClCompile>
+    <ClCompile Include="..\connective\connective_find.cpp">
+      <Filter>connective</Filter>
+    </ClCompile>
+    <ClCompile Include="..\connective\connective_search.cpp">
+      <Filter>connective</Filter>
+    </ClCompile>
+    <ClCompile Include="..\connective\connective_search_g2.cpp">
+      <Filter>connective</Filter>
+    </ClCompile>
+    <ClCompile Include="..\connective\connective_status.cpp">
+      <Filter>connective</Filter>
+    </ClCompile>
+    <ClCompile Include="..\connective\connective_watch.cpp">
+      <Filter>connective</Filter>
+    </ClCompile>
+    <ClCompile Include="..\panel\panel_controller.cpp">
+      <Filter>panel</Filter>
+    </ClCompile>
+    <ClCompile Include="..\panel\panel_device_tree.cpp">
+      <Filter>panel</Filter>
+    </ClCompile>
+    <ClCompile Include="..\panel\panel_instant_event.cpp">
+      <Filter>panel</Filter>
+    </ClCompile>
+    <ClCompile Include="..\panel\panel_screen.cpp">
+      <Filter>panel</Filter>
+    </ClCompile>
+    <ClCompile Include="..\panel\splitter_wnd.cpp">
+      <Filter>panel</Filter>
+    </ClCompile>
+    <ClCompile Include="..\panel\controller\controller_search.cpp">
+      <Filter>panel\controller</Filter>
+    </ClCompile>
+    <ClCompile Include="..\panel\controller\controller_search_g2.cpp">
+      <Filter>panel\controller</Filter>
+    </ClCompile>
+    <ClCompile Include="..\panel\controller\controller_watch.cpp">
+      <Filter>panel\controller</Filter>
+    </ClCompile>
+    <ClCompile Include="..\screen\camera_view.cpp">
+      <Filter>screen</Filter>
+    </ClCompile>
+    <ClCompile Include="..\screen\frame_buffer_manager.cpp">
+      <Filter>screen</Filter>
+    </ClCompile>
+    <ClCompile Include="..\screen\screen_actuator.cpp">
+      <Filter>screen</Filter>
+    </ClCompile>
+    <ClCompile Include="..\screen\screen_common.cpp">
+      <Filter>screen</Filter>
+    </ClCompile>
+    <ClCompile Include="..\screen\screen_drop_target.cpp">
+      <Filter>screen</Filter>
+    </ClCompile>
+    <ClCompile Include="..\screen\screen_formatter.cpp">
+      <Filter>screen</Filter>
+    </ClCompile>
+    <ClCompile Include="..\screen\screen_view.cpp">
+      <Filter>screen</Filter>
+    </ClCompile>
+    <ClCompile Include="..\screen\painter\layer_osd.cpp">
+      <Filter>screen\painter</Filter>
+    </ClCompile>
+    <ClCompile Include="..\screen\painter\painter.cpp">
+      <Filter>screen\painter</Filter>
+    </ClCompile>
+    <ClCompile Include="..\screen\frame_buffer\buffer_queue_play.cpp">
+      <Filter>screen\frame_buffer</Filter>
+    </ClCompile>
+    <ClCompile Include="..\screen\frame_buffer\frame_buffer.cpp">
+      <Filter>screen\frame_buffer</Filter>
+    </ClCompile>
+    <ClCompile Include="..\screen\frame_buffer\frame_buffer_search.cpp">
+      <Filter>screen\frame_buffer</Filter>
+    </ClCompile>
+    <ClCompile Include="..\screen\frame_buffer\frame_buffer_search_g2.cpp">
+      <Filter>screen\frame_buffer</Filter>
+    </ClCompile>
+    <ClCompile Include="..\screen\frame_buffer\frame_buffer_watch.cpp">
+      <Filter>screen\frame_buffer</Filter>
+    </ClCompile>
+    <ClCompile Include="..\screen\frame_buffer\frame_element.cpp">
+      <Filter>screen\frame_buffer</Filter>
+    </ClCompile>
+    <ClCompile Include="..\screen\text_in\text_in_queue.cpp">
+      <Filter>screen\text_in</Filter>
+    </ClCompile>
+    <ClCompile Include="..\control\device_tree.cpp">
+      <Filter>control</Filter>
+    </ClCompile>
+    <ClCompile Include="..\control\drag_drop_impl.cpp">
+      <Filter>control</Filter>
+    </ClCompile>
+    <ClCompile Include="..\control\drop_target.cpp">
+      <Filter>control</Filter>
+    </ClCompile>
+    <ClCompile Include="..\control\message_box.cpp">
+      <Filter>control</Filter>
+    </ClCompile>
+    <ClCompile Include="..\control\ptz\ptz_advanced_dlg.cpp">
+      <Filter>control\ptz</Filter>
+    </ClCompile>
+    <ClCompile Include="..\control\ptz\ptz_preset_dlg.cpp">
+      <Filter>control\ptz</Filter>
+    </ClCompile>
+    <ClCompile Include="..\control\play\calendar_dlg.cpp">
+      <Filter>control\play</Filter>
+    </ClCompile>
+    <ClCompile Include="..\control\play\clip_copy_dlg.cpp">
+      <Filter>control\play</Filter>
+    </ClCompile>
+    <ClCompile Include="..\control\play\clip_copy_password_dlg.cpp">
+      <Filter>control\play</Filter>
+    </ClCompile>
+    <ClCompile Include="..\control\play\search_condition_dlg.cpp">
+      <Filter>control\play</Filter>
+    </ClCompile>
+    <ClCompile Include="..\control\play\search_condition_event_ctrl.cpp">
+      <Filter>control\play</Filter>
+    </ClCompile>
+    <ClCompile Include="..\control\play\search_condition_text_in_ctrl.cpp">
+      <Filter>control\play</Filter>
+    </ClCompile>
+    <ClCompile Include="..\control\play\search_event_list.cpp">
+      <Filter>control\play</Filter>
+    </ClCompile>
+    <ClCompile Include="..\control\play\search_event_progress.cpp">
+      <Filter>control\play</Filter>
+    </ClCompile>
+    <ClCompile Include="..\control\play\search_g2_condition_dlg.cpp">
+      <Filter>control\play</Filter>
+    </ClCompile>
+    <ClCompile Include="..\control\play\search_g2_condition_event_ctrl.cpp">
+      <Filter>control\play</Filter>
+    </ClCompile>
+    <ClCompile Include="..\control\play\search_g2_condition_text_in_ctrl.cpp">
+      <Filter>control\play</Filter>
+    </ClCompile>
+    <ClCompile Include="..\control\play\search_g2_event_list.cpp">
+      <Filter>control\play</Filter>
+    </ClCompile>
+    <ClCompile Include="..\control\play\select_external_tango_dlg.cpp">
+      <Filter>control\play</Filter>
+    </ClCompile>
+    <ClCompile Include="..\control\play\select_scope_dlg.cpp">
+      <Filter>control\play</Filter>
+    </ClCompile>
+    <ClCompile Include="..\control\play\select_segment_dlg.cpp">
+      <Filter>control\play</Filter>
+    </ClCompile>
+    <ClCompile Include="..\control\play\time_goto_dlg.cpp">
+      <Filter>control\play</Filter>
+    </ClCompile>
+    <ClCompile Include="..\control\play\time_table_base.cpp">
+      <Filter>control\play</Filter>
+    </ClCompile>
+    <ClCompile Include="..\control\play\time_table_hour.cpp">
+      <Filter>control\play</Filter>
+    </ClCompile>
+    <ClCompile Include="..\control\play\time_table_minute.cpp">
+      <Filter>control\play</Filter>
+    </ClCompile>
+    <ClCompile Include="..\control\play\time_table_minute_g2.cpp">
+      <Filter>control\play</Filter>
+    </ClCompile>
+    <ClCompile Include="..\control\play\time_table_minute_idr.cpp">
+      <Filter>control\play</Filter>
+    </ClCompile>
+    <ClCompile Include="..\control\event\event_condition_dlg.cpp">
+      <Filter>control\event</Filter>
+    </ClCompile>
+    <ClCompile Include="..\control\event\event_list_ctrl.cpp">
+      <Filter>control\event</Filter>
+    </ClCompile>
+    <ClCompile Include="..\control\status\status_dlg.cpp">
+      <Filter>control\status</Filter>
+    </ClCompile>
+    <ClCompile Include="..\search\search_data.cpp">
+      <Filter>search</Filter>
+    </ClCompile>
+    <ClCompile Include="..\search\search_data_manager.cpp">
+      <Filter>search</Filter>
+    </ClCompile>
+    <ClCompile Include="..\search\search_date_info.cpp">
+      <Filter>search</Filter>
+    </ClCompile>
+    <ClCompile Include="..\search\search_minute_info.cpp">
+      <Filter>search</Filter>
+    </ClCompile>
+    <ClCompile Include="..\device\device_info_dlg.cpp">
+      <Filter>device</Filter>
+    </ClCompile>
+    <ClCompile Include="..\device\device_info_manager.cpp">
+      <Filter>device</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\sampler\cpp\g2client_decoder.cpp">
+      <Filter>GDK\sampler</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\sampler\cpp\g2client_device_info.cpp">
+      <Filter>GDK\sampler</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\sampler\cpp\g2client_dualaudio.cpp">
+      <Filter>GDK\sampler</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\sampler\cpp\g2client_fen.cpp">
+      <Filter>GDK\sampler</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\sampler\cpp\g2client_search.cpp">
+      <Filter>GDK\sampler</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\sampler\cpp\g2client_search_g2.cpp">
+      <Filter>GDK\sampler</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\sampler\cpp\g2client_status.cpp">
+      <Filter>GDK\sampler</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\sampler\cpp\g2client_watch.cpp">
+      <Filter>GDK\sampler</Filter>
+    </ClCompile>
+    <ClCompile Include="..\G2Client.cpp" />
+    <ClCompile Include="..\G2ClientDoc.cpp" />
+    <ClCompile Include="..\G2ClientSide.cpp" />
+    <ClCompile Include="..\G2ClientView.cpp" />
+    <ClCompile Include="..\MainFrm.cpp" />
+    <ClCompile Include="..\stdafx.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="..\connective\connective_camera_map.h">
+      <Filter>connective</Filter>
+    </ClInclude>
+    <ClInclude Include="..\connective\connective_find.h">
+      <Filter>connective</Filter>
+    </ClInclude>
+    <ClInclude Include="..\connective\connective_host_list.h">
+      <Filter>connective</Filter>
+    </ClInclude>
+    <ClInclude Include="..\panel\panel_controller.h">
+      <Filter>panel</Filter>
+    </ClInclude>
+    <ClInclude Include="..\panel\panel_device_tree.h">
+      <Filter>panel</Filter>
+    </ClInclude>
+    <ClInclude Include="..\panel\panel_instant_event.h">
+      <Filter>panel</Filter>
+    </ClInclude>
+    <ClInclude Include="..\panel\panel_screen.h">
+      <Filter>panel</Filter>
+    </ClInclude>
+    <ClInclude Include="..\panel\splitter_wnd.h">
+      <Filter>panel</Filter>
+    </ClInclude>
+    <ClInclude Include="..\panel\controller\controller_base.h">
+      <Filter>panel\controller</Filter>
+    </ClInclude>
+    <ClInclude Include="..\panel\controller\controller_search.h">
+      <Filter>panel\controller</Filter>
+    </ClInclude>
+    <ClInclude Include="..\panel\controller\controller_search_g2.h">
+      <Filter>panel\controller</Filter>
+    </ClInclude>
+    <ClInclude Include="..\panel\controller\controller_watch.h">
+      <Filter>panel\controller</Filter>
+    </ClInclude>
+    <ClInclude Include="..\screen\camera_view.h">
+      <Filter>screen</Filter>
+    </ClInclude>
+    <ClInclude Include="..\screen\frame_buffer_manager.h">
+      <Filter>screen</Filter>
+    </ClInclude>
+    <ClInclude Include="..\screen\screen_actuator.h">
+      <Filter>screen</Filter>
+    </ClInclude>
+    <ClInclude Include="..\screen\screen_actuator_listener.h">
+      <Filter>screen</Filter>
+    </ClInclude>
+    <ClInclude Include="..\screen\screen_common.h">
+      <Filter>screen</Filter>
+    </ClInclude>
+    <ClInclude Include="..\screen\screen_drop_target.h">
+      <Filter>screen</Filter>
+    </ClInclude>
+    <ClInclude Include="..\screen\screen_formatter.h">
+      <Filter>screen</Filter>
+    </ClInclude>
+    <ClInclude Include="..\screen\screen_listener.h">
+      <Filter>screen</Filter>
+    </ClInclude>
+    <ClInclude Include="..\screen\screen_view.h">
+      <Filter>screen</Filter>
+    </ClInclude>
+    <ClInclude Include="..\screen\painter\layer_osd.h">
+      <Filter>screen\painter</Filter>
+    </ClInclude>
+    <ClInclude Include="..\screen\painter\painter.h">
+      <Filter>screen\painter</Filter>
+    </ClInclude>
+    <ClInclude Include="..\screen\frame_buffer\buffer_queue_play.h">
+      <Filter>screen\frame_buffer</Filter>
+    </ClInclude>
+    <ClInclude Include="..\screen\frame_buffer\frame_buffer.h">
+      <Filter>screen\frame_buffer</Filter>
+    </ClInclude>
+    <ClInclude Include="..\screen\frame_buffer\frame_buffer_search.h">
+      <Filter>screen\frame_buffer</Filter>
+    </ClInclude>
+    <ClInclude Include="..\screen\frame_buffer\frame_buffer_search_g2.h">
+      <Filter>screen\frame_buffer</Filter>
+    </ClInclude>
+    <ClInclude Include="..\screen\frame_buffer\frame_buffer_watch.h">
+      <Filter>screen\frame_buffer</Filter>
+    </ClInclude>
+    <ClInclude Include="..\screen\frame_buffer\frame_element.h">
+      <Filter>screen\frame_buffer</Filter>
+    </ClInclude>
+    <ClInclude Include="..\screen\text_in\text_in_queue.h">
+      <Filter>screen\text_in</Filter>
+    </ClInclude>
+    <ClInclude Include="..\control\device_tree.h">
+      <Filter>control</Filter>
+    </ClInclude>
+    <ClInclude Include="..\control\drag_drop_impl.h">
+      <Filter>control</Filter>
+    </ClInclude>
+    <ClInclude Include="..\control\drop_target.h">
+      <Filter>control</Filter>
+    </ClInclude>
+    <ClInclude Include="..\control\message_box.h">
+      <Filter>control</Filter>
+    </ClInclude>
+    <ClInclude Include="..\control\ptz\ptz_advanced_dlg.h">
+      <Filter>control\ptz</Filter>
+    </ClInclude>
+    <ClInclude Include="..\control\ptz\ptz_preset_dlg.h">
+      <Filter>control\ptz</Filter>
+    </ClInclude>
+    <ClInclude Include="..\control\play\calendar_dlg.h">
+      <Filter>control\play</Filter>
+    </ClInclude>
+    <ClInclude Include="..\control\play\clip_copy_dlg.h">
+      <Filter>control\play</Filter>
+    </ClInclude>
+    <ClInclude Include="..\control\play\clip_copy_password_dlg.h">
+      <Filter>control\play</Filter>
+    </ClInclude>
+    <ClInclude Include="..\control\play\search_condition_dlg.h">
+      <Filter>control\play</Filter>
+    </ClInclude>
+    <ClInclude Include="..\control\play\search_condition_event_ctrl.h">
+      <Filter>control\play</Filter>
+    </ClInclude>
+    <ClInclude Include="..\control\play\search_condition_text_in_ctrl.h">
+      <Filter>control\play</Filter>
+    </ClInclude>
+    <ClInclude Include="..\control\play\search_event_list.h">
+      <Filter>control\play</Filter>
+    </ClInclude>
+    <ClInclude Include="..\control\play\search_event_progress.h">
+      <Filter>control\play</Filter>
+    </ClInclude>
+    <ClInclude Include="..\control\play\search_g2_condition_dlg.h">
+      <Filter>control\play</Filter>
+    </ClInclude>
+    <ClInclude Include="..\control\play\search_g2_condition_event_ctrl.h">
+      <Filter>control\play</Filter>
+    </ClInclude>
+    <ClInclude Include="..\control\play\search_g2_condition_text_in_ctrl.h">
+      <Filter>control\play</Filter>
+    </ClInclude>
+    <ClInclude Include="..\control\play\search_g2_event_list.h">
+      <Filter>control\play</Filter>
+    </ClInclude>
+    <ClInclude Include="..\control\play\select_external_tango_dlg.h">
+      <Filter>control\play</Filter>
+    </ClInclude>
+    <ClInclude Include="..\control\play\select_scope_dlg.h">
+      <Filter>control\play</Filter>
+    </ClInclude>
+    <ClInclude Include="..\control\play\select_segment_dlg.h">
+      <Filter>control\play</Filter>
+    </ClInclude>
+    <ClInclude Include="..\control\play\time_goto_dlg.h">
+      <Filter>control\play</Filter>
+    </ClInclude>
+    <ClInclude Include="..\control\play\time_table_base.h">
+      <Filter>control\play</Filter>
+    </ClInclude>
+    <ClInclude Include="..\control\play\time_table_hour.h">
+      <Filter>control\play</Filter>
+    </ClInclude>
+    <ClInclude Include="..\control\play\time_table_minute.h">
+      <Filter>control\play</Filter>
+    </ClInclude>
+    <ClInclude Include="..\control\play\time_table_minute_g2.h">
+      <Filter>control\play</Filter>
+    </ClInclude>
+    <ClInclude Include="..\control\play\time_table_minute_idr.h">
+      <Filter>control\play</Filter>
+    </ClInclude>
+    <ClInclude Include="..\control\play\listener\listener_search_event_list.h">
+      <Filter>control\play\listener</Filter>
+    </ClInclude>
+    <ClInclude Include="..\control\play\listener\listener_search_g2_event_list.h">
+      <Filter>control\play\listener</Filter>
+    </ClInclude>
+    <ClInclude Include="..\control\play\listener\listener_time_table.h">
+      <Filter>control\play\listener</Filter>
+    </ClInclude>
+    <ClInclude Include="..\control\event\event_condition_dlg.h">
+      <Filter>control\event</Filter>
+    </ClInclude>
+    <ClInclude Include="..\control\event\event_list_ctrl.h">
+      <Filter>control\event</Filter>
+    </ClInclude>
+    <ClInclude Include="..\control\status\status_dlg.h">
+      <Filter>control\status</Filter>
+    </ClInclude>
+    <ClInclude Include="..\common\client_define.h">
+      <Filter>common</Filter>
+    </ClInclude>
+    <ClInclude Include="..\common\client_functional.h">
+      <Filter>common</Filter>
+    </ClInclude>
+    <ClInclude Include="..\common\client_validate.h">
+      <Filter>common</Filter>
+    </ClInclude>
+    <ClInclude Include="..\common\event_functional.h">
+      <Filter>common</Filter>
+    </ClInclude>
+    <ClInclude Include="..\common\user_message.h">
+      <Filter>common</Filter>
+    </ClInclude>
+    <ClInclude Include="..\search\search_common.h">
+      <Filter>search</Filter>
+    </ClInclude>
+    <ClInclude Include="..\search\search_data.h">
+      <Filter>search</Filter>
+    </ClInclude>
+    <ClInclude Include="..\search\search_data_manager.h">
+      <Filter>search</Filter>
+    </ClInclude>
+    <ClInclude Include="..\search\search_date_info.h">
+      <Filter>search</Filter>
+    </ClInclude>
+    <ClInclude Include="..\search\search_minute_info.h">
+      <Filter>search</Filter>
+    </ClInclude>
+    <ClInclude Include="..\device\device_info_dlg.h">
+      <Filter>device</Filter>
+    </ClInclude>
+    <ClInclude Include="..\device\device_info_manager.h">
+      <Filter>device</Filter>
+    </ClInclude>
+    <ClInclude Include="..\device\device_info_repository.h">
+      <Filter>device</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\include\g2_decoder.h">
+      <Filter>GDK\include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\include\g2_define.h">
+      <Filter>GDK\include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\include\g2_define_decoder.h">
+      <Filter>GDK\include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\include\g2_define_device_info.h">
+      <Filter>GDK\include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\include\g2_define_fen.h">
+      <Filter>GDK\include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\include\g2_define_live.h">
+      <Filter>GDK\include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\include\g2_define_main.h">
+      <Filter>GDK\include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\include\g2_define_play.h">
+      <Filter>GDK\include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\include\g2_define_search.h">
+      <Filter>GDK\include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\include\g2_define_search_g2.h">
+      <Filter>GDK\include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\include\g2_define_status.h">
+      <Filter>GDK\include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\include\g2_define_watch.h">
+      <Filter>GDK\include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\include\g2_device_info.h">
+      <Filter>GDK\include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\include\g2_dualaudio.h">
+      <Filter>GDK\include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\include\g2_foundation.h">
+      <Filter>GDK\include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\include\g2_main.h">
+      <Filter>GDK\include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\include\g2_search.h">
+      <Filter>GDK\include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\include\g2_search_g2.h">
+      <Filter>GDK\include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\include\g2_status.h">
+      <Filter>GDK\include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\include\g2_watch.h">
+      <Filter>GDK\include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\sampler\cpp\g2client_decoder.h">
+      <Filter>GDK\sampler</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\sampler\cpp\g2client_device_info.h">
+      <Filter>GDK\sampler</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\sampler\cpp\g2client_device_info_listener.h">
+      <Filter>GDK\sampler</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\sampler\cpp\g2client_dualaudio.h">
+      <Filter>GDK\sampler</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\sampler\cpp\g2client_dualaudio_listener.h">
+      <Filter>GDK\sampler</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\sampler\cpp\g2client_fen.h">
+      <Filter>GDK\sampler</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\sampler\cpp\g2client_fen_listener.h">
+      <Filter>GDK\sampler</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\sampler\cpp\g2client_search.h">
+      <Filter>GDK\sampler</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\sampler\cpp\g2client_search_g2.h">
+      <Filter>GDK\sampler</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\sampler\cpp\g2client_search_g2_listener.h">
+      <Filter>GDK\sampler</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\sampler\cpp\g2client_search_g2_listener_saver.h">
+      <Filter>GDK\sampler</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\sampler\cpp\g2client_search_g2_listener_sole.h">
+      <Filter>GDK\sampler</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\sampler\cpp\g2client_search_listener.h">
+      <Filter>GDK\sampler</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\sampler\cpp\g2client_search_listener_saver.h">
+      <Filter>GDK\sampler</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\sampler\cpp\g2client_status.h">
+      <Filter>GDK\sampler</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\sampler\cpp\g2client_status_listener.h">
+      <Filter>GDK\sampler</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\sampler\cpp\g2client_watch.h">
+      <Filter>GDK\sampler</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\sampler\cpp\g2client_watch_listener.h">
+      <Filter>GDK\sampler</Filter>
+    </ClInclude>
+    <ClInclude Include="..\G2Client.h" />
+    <ClInclude Include="..\G2ClientDoc.h" />
+    <ClInclude Include="..\G2ClientSide.h" />
+    <ClInclude Include="..\G2ClientView.h" />
+    <ClInclude Include="..\MainFrm.h" />
+    <ClInclude Include="..\Resource.h" />
+    <ClInclude Include="..\stdafx.h" />
+    <ClInclude Include="..\..\..\sampler\cpp\foundation\g2color.h">
+      <Filter>GDK\sampler\foundation</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\sampler\cpp\foundation\g2color.hpp">
+      <Filter>GDK\sampler\foundation</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\sampler\cpp\foundation\g2ivmetadata_info.h">
+      <Filter>GDK\sampler\foundation</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\sampler\cpp\foundation\g2ivmetadata_info.hpp">
+      <Filter>GDK\sampler\foundation</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\sampler\cpp\foundation\g2ivobject.h">
+      <Filter>GDK\sampler\foundation</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\sampler\cpp\foundation\g2ivobject.hpp">
+      <Filter>GDK\sampler\foundation</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\sampler\cpp\foundation\g2monitoring_device_status.h">
+      <Filter>GDK\sampler\foundation</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\sampler\cpp\foundation\g2monitoring_device_status.hpp">
+      <Filter>GDK\sampler\foundation</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\sampler\cpp\foundation\g2scope.h">
+      <Filter>GDK\sampler\foundation</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\sampler\cpp\foundation\g2scope.hpp">
+      <Filter>GDK\sampler\foundation</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\sampler\cpp\foundation\g2shape.h">
+      <Filter>GDK\sampler\foundation</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\sampler\cpp\foundation\g2shape.hpp">
+      <Filter>GDK\sampler\foundation</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\sampler\cpp\foundation\g2spot.h">
+      <Filter>GDK\sampler\foundation</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\sampler\cpp\foundation\g2spot.hpp">
+      <Filter>GDK\sampler\foundation</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\sampler\cpp\foundation\g2time.h">
+      <Filter>GDK\sampler\foundation</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\sampler\cpp\foundation\g2time.hpp">
+      <Filter>GDK\sampler\foundation</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\sampler\cpp\foundation\g2time_span.h">
+      <Filter>GDK\sampler\foundation</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\sampler\cpp\foundation\g2time_span.hpp">
+      <Filter>GDK\sampler\foundation</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="..\connective\connective_camera_map.inl">
+      <Filter>connective</Filter>
+    </None>
+    <None Include="..\connective\connective_host_list.inl">
+      <Filter>connective</Filter>
+    </None>
+    <None Include="..\res\tester_cpp_ras.ico">
+      <Filter>res</Filter>
+    </None>
+    <None Include="..\res\tester_cpp_ras.rc2">
+      <Filter>res</Filter>
+    </None>
+    <None Include="..\ReadMe.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="..\tester_cpp_ras.rc">
+      <Filter>res</Filter>
+    </ResourceCompile>
+  </ItemGroup>
+</Project>

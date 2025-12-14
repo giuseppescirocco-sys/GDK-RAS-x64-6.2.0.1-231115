@@ -1,0 +1,48 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="GDK">
+      <UniqueIdentifier>{46c63fe6-da09-4900-9b29-029845f09f9b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="GDK\include">
+      <UniqueIdentifier>{22b405d1-8a70-401d-8a74-a23bf3a8e086}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="GDK\sampler">
+      <UniqueIdentifier>{dd911422-d92b-451e-94a0-6247815bc41f}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="..\..\..\include\g2_define.h">
+      <Filter>GDK\include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\include\g2_define_live.h">
+      <Filter>GDK\include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\include\g2_define_main.h">
+      <Filter>GDK\include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\include\g2_foundation.h">
+      <Filter>GDK\include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\include\g2_main.h">
+      <Filter>GDK\include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\include\g2_watch.h">
+      <Filter>GDK\include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\sampler\cpp\g2client_watch.h">
+      <Filter>GDK\sampler</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\sampler\cpp\g2client_watch_listener.h">
+      <Filter>GDK\sampler</Filter>
+    </ClInclude>
+    <ClInclude Include="stdafx.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="..\..\..\sampler\cpp\g2client_watch.cpp">
+      <Filter>GDK\sampler</Filter>
+    </ClCompile>
+    <ClCompile Include="G2NetworkAlarm.cpp" />
+    <ClCompile Include="stdafx.cpp" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<internal_data xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <ni>
+    <_version>
+      <_version>0</_version>
+    </_version>
+    <_address_type>DVRNS</_address_type>
+    <_command_protocol_type>IDIS</_command_protocol_type>
+    <_media_stream_protocol_type>IDIS</_media_stream_protocol_type>
+    <_media_record_protocol_type>IDIS</_media_record_protocol_type>
+    <_media_search_protocol_type>IDIS</_media_search_protocol_type>
+    <_address>loggebor1</_address>
+    <_user_id>admin</_user_id>
+    <_password />
+    <_extra_server_address>dvrnames.net</_extra_server_address>
+    <_mac />
+    <_port>
+      <unsignedShort>0</unsignedShort>
+      <unsignedShort>0</unsignedShort>
+      <unsignedShort>0</unsignedShort>
+      <unsignedShort>8016</unsignedShort>
+      <unsignedShort>0</unsignedShort>
+      <unsignedShort>0</unsignedShort>
+      <unsignedShort>0</unsignedShort>
+      <unsignedShort>0</unsignedShort>
+      <unsignedShort>0</unsignedShort>
+      <unsignedShort>10088</unsignedShort>
+      <unsignedShort>0</unsignedShort>
+      <unsignedShort>0</unsignedShort>
+      <unsignedShort>0</unsignedShort>
+    </_port>
+    <_uri>
+      <_len>0</_len>
+    </_uri>
+  </ni>
+  <FEN_query>false</FEN_query>
+  <port_check>8016</port_check>
+  <port_check_use>true</port_check_use>
+  <port_unity>false</port_unity>
+  <search_G2>false</search_G2>
+  <IDR>false</IDR>
+</internal_data>

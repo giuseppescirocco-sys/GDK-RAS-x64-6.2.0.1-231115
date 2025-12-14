@@ -1,0 +1,60 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="GDK">
+      <UniqueIdentifier>{76b54ff8-2309-4d0c-84ae-98bd6eea4e97}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="GDK\include">
+      <UniqueIdentifier>{4e77f63d-7229-4a00-a8af-9a77acb065b3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="GDK\sampler">
+      <UniqueIdentifier>{ff5dd25d-2e30-4fb8-880f-545d960769bb}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="..\..\..\include\g2_define.h">
+      <Filter>GDK\include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\include\g2_define_decoder.h">
+      <Filter>GDK\include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\include\g2_define_live.h">
+      <Filter>GDK\include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\include\g2_define_main.h">
+      <Filter>GDK\include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\include\g2_foundation.h">
+      <Filter>GDK\include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\include\g2_looker.h">
+      <Filter>GDK\include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\include\g2_main.h">
+      <Filter>GDK\include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\include\g2_watch.h">
+      <Filter>GDK\include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\sampler\cpp\g2client_decoder.h">
+      <Filter>GDK\sampler</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\sampler\cpp\g2client_watch.h">
+      <Filter>GDK\sampler</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\sampler\cpp\g2client_watch_listener.h">
+      <Filter>GDK\sampler</Filter>
+    </ClInclude>
+    <ClInclude Include="stdafx.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="..\..\..\sampler\cpp\g2client_decoder.cpp">
+      <Filter>GDK\sampler</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\sampler\cpp\g2client_watch.cpp">
+      <Filter>GDK\sampler</Filter>
+    </ClCompile>
+    <ClCompile Include="stdafx.cpp" />
+    <ClCompile Include="G2WatchRDSControl.cpp" />
+  </ItemGroup>
+</Project>

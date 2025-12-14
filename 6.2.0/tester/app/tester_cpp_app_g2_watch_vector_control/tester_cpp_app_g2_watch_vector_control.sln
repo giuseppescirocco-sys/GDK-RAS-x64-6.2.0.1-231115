@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.30621.155
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "tester_cpp_app_g2_watch_vector_control", "tester_cpp_app_g2_watch_vector_control.vcxproj", "{DDC4D1B1-382E-4109-865B-743B30803B0D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x86 = Debug|x86
+		DebugMT|x86 = DebugMT|x86
+		Release|x86 = Release|x86
+		ReleaseMT|x86 = ReleaseMT|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{DDC4D1B1-382E-4109-865B-743B30803B0D}.Debug|x86.ActiveCfg = Debug|Win32
+		{DDC4D1B1-382E-4109-865B-743B30803B0D}.Debug|x86.Build.0 = Debug|Win32
+		{DDC4D1B1-382E-4109-865B-743B30803B0D}.DebugMT|x86.ActiveCfg = DebugMT|Win32
+		{DDC4D1B1-382E-4109-865B-743B30803B0D}.DebugMT|x86.Build.0 = DebugMT|Win32
+		{DDC4D1B1-382E-4109-865B-743B30803B0D}.Release|x86.ActiveCfg = Release|Win32
+		{DDC4D1B1-382E-4109-865B-743B30803B0D}.Release|x86.Build.0 = Release|Win32
+		{DDC4D1B1-382E-4109-865B-743B30803B0D}.ReleaseMT|x86.ActiveCfg = ReleaseMT|Win32
+		{DDC4D1B1-382E-4109-865B-743B30803B0D}.ReleaseMT|x86.Build.0 = ReleaseMT|Win32
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {942515A9-9400-44D0-A024-7DB461643DF8}
+	EndGlobalSection
+EndGlobal

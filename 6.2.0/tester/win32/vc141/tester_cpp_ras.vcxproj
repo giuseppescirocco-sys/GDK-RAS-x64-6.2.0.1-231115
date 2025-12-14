@@ -1,0 +1,660 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="DebugMT|Win32">
+      <Configuration>DebugMT</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="DebugMT|x64">
+      <Configuration>DebugMT</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="ReleaseMT|Win32">
+      <Configuration>ReleaseMT</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="ReleaseMT|x64">
+      <Configuration>ReleaseMT</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{F3C304C1-2A90-4302-8ECF-A6CD8308B0C3}</ProjectGuid>
+    <RootNamespace>G2Client_RAS</RootNamespace>
+    <Keyword>MFCProj</Keyword>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='ReleaseMT|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseOfMfc>Static</UseOfMfc>
+    <CharacterSet>Unicode</CharacterSet>
+    <PlatformToolset>v141</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='DebugMT|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseOfMfc>Static</UseOfMfc>
+    <CharacterSet>Unicode</CharacterSet>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v141</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseOfMfc>Dynamic</UseOfMfc>
+    <CharacterSet>Unicode</CharacterSet>
+    <PlatformToolset>v141</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseOfMfc>Dynamic</UseOfMfc>
+    <CharacterSet>Unicode</CharacterSet>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v141</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='ReleaseMT|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseOfMfc>Static</UseOfMfc>
+    <CharacterSet>Unicode</CharacterSet>
+    <PlatformToolset>v141</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='DebugMT|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseOfMfc>Static</UseOfMfc>
+    <CharacterSet>Unicode</CharacterSet>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v141</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseOfMfc>Dynamic</UseOfMfc>
+    <CharacterSet>Unicode</CharacterSet>
+    <PlatformToolset>v141</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseOfMfc>Dynamic</UseOfMfc>
+    <CharacterSet>Unicode</CharacterSet>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v141</PlatformToolset>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='ReleaseMT|Win32'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='DebugMT|Win32'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='ReleaseMT|x64'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='DebugMT|x64'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup>
+    <_ProjectFileVersion>16.0.30028.132</_ProjectFileVersion>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <OutDir>..\..\..\bin\</OutDir>
+    <IntDir>build\$(PlatformToolset)\temp\$(PlatformShortName)\$(Configuration)\</IntDir>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <OutDir>..\..\..\bin\</OutDir>
+    <IntDir>build\$(PlatformToolset)\temp\$(PlatformShortName)\$(Configuration)\</IntDir>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <OutDir>..\..\..\bin\</OutDir>
+    <IntDir>build\$(PlatformToolset)\temp\$(PlatformShortName)\$(Configuration)\</IntDir>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <OutDir>..\..\..\bin\</OutDir>
+    <IntDir>build\$(PlatformToolset)\temp\$(PlatformShortName)\$(Configuration)\</IntDir>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='DebugMT|Win32'">
+    <OutDir>..\..\..\bin\</OutDir>
+    <IntDir>build\$(PlatformToolset)\temp\$(PlatformShortName)\$(Configuration)\</IntDir>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='DebugMT|x64'">
+    <OutDir>..\..\..\bin\</OutDir>
+    <IntDir>build\$(PlatformToolset)\temp\$(PlatformShortName)\$(Configuration)\</IntDir>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='ReleaseMT|Win32'">
+    <OutDir>..\..\..\bin\</OutDir>
+    <IntDir>build\$(PlatformToolset)\temp\$(PlatformShortName)\$(Configuration)\</IntDir>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='ReleaseMT|x64'">
+    <OutDir>..\..\..\bin\</OutDir>
+    <IntDir>build\$(PlatformToolset)\temp\$(PlatformShortName)\$(Configuration)\</IntDir>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <Midl>
+      <PreprocessorDefinitions>_DEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <MkTypLibCompatible>false</MkTypLibCompatible>
+      <ValidateAllParameters>false</ValidateAllParameters>
+    </Midl>
+    <ClCompile>
+      <Optimization>Disabled</Optimization>
+      <AdditionalIncludeDirectories>./;../;../../;../../../;../../../include;../../../sampler;../../../sampler/cpp;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <PreprocessorDefinitions>WIN32;_WINDOWS;_DEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <RuntimeLibrary>MultiThreadedDebugDLL</RuntimeLibrary>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <WarningLevel>Level3</WarningLevel>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <SDLCheck>true</SDLCheck>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>_DEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <Culture>0x0409</Culture>
+      <AdditionalIncludeDirectories>$(IntDir);%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Link>
+      <AdditionalLibraryDirectories>..\..\..\bin;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <GenerateDebugInformation>DebugFastLink</GenerateDebugInformation>
+      <SubSystem>Windows</SubSystem>
+      <TargetMachine>MachineX86</TargetMachine>
+    </Link>
+    <Manifest>
+      <EnableDpiAwareness>false</EnableDpiAwareness>
+    </Manifest>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <Midl>
+      <PreprocessorDefinitions>_DEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <MkTypLibCompatible>false</MkTypLibCompatible>
+      <TargetEnvironment>X64</TargetEnvironment>
+    </Midl>
+    <ClCompile>
+      <Optimization>Disabled</Optimization>
+      <AdditionalIncludeDirectories>./;../;../../;../../../;../../../include;../../../sampler;../../../sampler/cpp;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <PreprocessorDefinitions>WIN32;_WINDOWS;_DEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <RuntimeLibrary>MultiThreadedDebugDLL</RuntimeLibrary>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <WarningLevel>Level3</WarningLevel>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <SDLCheck>true</SDLCheck>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>_DEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <Culture>0x0409</Culture>
+      <AdditionalIncludeDirectories>$(IntDir);%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Link>
+      <AdditionalLibraryDirectories>..\..\..\bin;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <GenerateDebugInformation>DebugFastLink</GenerateDebugInformation>
+      <SubSystem>Windows</SubSystem>
+      <TargetMachine>MachineX64</TargetMachine>
+    </Link>
+    <Manifest>
+      <EnableDpiAwareness>false</EnableDpiAwareness>
+    </Manifest>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <Midl>
+      <PreprocessorDefinitions>NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <MkTypLibCompatible>false</MkTypLibCompatible>
+      <ValidateAllParameters>false</ValidateAllParameters>
+    </Midl>
+    <ClCompile>
+      <AdditionalIncludeDirectories>./;../;../../;../../../;../../../include;../../../sampler;../../../sampler/cpp;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <PreprocessorDefinitions>WIN32;_WINDOWS;NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <WarningLevel>Level3</WarningLevel>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <SDLCheck>true</SDLCheck>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <Culture>0x0409</Culture>
+      <AdditionalIncludeDirectories>$(IntDir);%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Link>
+      <AdditionalLibraryDirectories>..\..\..\bin;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <SubSystem>Windows</SubSystem>
+      <OptimizeReferences>true</OptimizeReferences>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <TargetMachine>MachineX86</TargetMachine>
+    </Link>
+    <Manifest>
+      <EnableDpiAwareness>false</EnableDpiAwareness>
+    </Manifest>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <Midl>
+      <PreprocessorDefinitions>NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <MkTypLibCompatible>false</MkTypLibCompatible>
+      <TargetEnvironment>X64</TargetEnvironment>
+    </Midl>
+    <ClCompile>
+      <AdditionalIncludeDirectories>./;../;../../;../../../;../../../include;../../../sampler;../../../sampler/cpp;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <PreprocessorDefinitions>WIN32;_WINDOWS;NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <WarningLevel>Level3</WarningLevel>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <SDLCheck>true</SDLCheck>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <Culture>0x0409</Culture>
+      <AdditionalIncludeDirectories>$(IntDir);%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Link>
+      <AdditionalLibraryDirectories>..\..\..\bin;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <SubSystem>Windows</SubSystem>
+      <OptimizeReferences>true</OptimizeReferences>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <TargetMachine>MachineX64</TargetMachine>
+    </Link>
+    <Manifest>
+      <EnableDpiAwareness>false</EnableDpiAwareness>
+    </Manifest>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='DebugMT|Win32'">
+    <Midl>
+      <PreprocessorDefinitions>_DEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <MkTypLibCompatible>false</MkTypLibCompatible>
+      <ValidateAllParameters>false</ValidateAllParameters>
+    </Midl>
+    <ClCompile>
+      <Optimization>Disabled</Optimization>
+      <AdditionalIncludeDirectories>./;../;../../;../../../;../../../include;../../../sampler;../../../sampler/cpp;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <PreprocessorDefinitions>WIN32;_WINDOWS;_DEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <RuntimeLibrary>MultiThreadedDebug</RuntimeLibrary>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <WarningLevel>Level3</WarningLevel>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <SDLCheck>true</SDLCheck>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>_DEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <Culture>0x0409</Culture>
+      <AdditionalIncludeDirectories>$(IntDir);%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Link>
+      <AdditionalLibraryDirectories>..\..\..\bin;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <GenerateDebugInformation>DebugFastLink</GenerateDebugInformation>
+      <SubSystem>Windows</SubSystem>
+      <TargetMachine>MachineX86</TargetMachine>
+    </Link>
+    <Manifest>
+      <EnableDpiAwareness>false</EnableDpiAwareness>
+    </Manifest>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='DebugMT|x64'">
+    <Midl>
+      <PreprocessorDefinitions>_DEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <MkTypLibCompatible>false</MkTypLibCompatible>
+      <TargetEnvironment>X64</TargetEnvironment>
+    </Midl>
+    <ClCompile>
+      <Optimization>Disabled</Optimization>
+      <AdditionalIncludeDirectories>./;../;../../;../../../;../../../include;../../../sampler;../../../sampler/cpp;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <PreprocessorDefinitions>WIN32;_WINDOWS;_DEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <RuntimeLibrary>MultiThreadedDebug</RuntimeLibrary>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <WarningLevel>Level3</WarningLevel>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <SDLCheck>true</SDLCheck>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>_DEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <Culture>0x0409</Culture>
+      <AdditionalIncludeDirectories>$(IntDir);%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Link>
+      <AdditionalLibraryDirectories>..\..\..\bin;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <GenerateDebugInformation>DebugFastLink</GenerateDebugInformation>
+      <SubSystem>Windows</SubSystem>
+      <TargetMachine>MachineX64</TargetMachine>
+    </Link>
+    <Manifest>
+      <EnableDpiAwareness>false</EnableDpiAwareness>
+    </Manifest>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='ReleaseMT|Win32'">
+    <Midl>
+      <PreprocessorDefinitions>NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <MkTypLibCompatible>false</MkTypLibCompatible>
+      <ValidateAllParameters>false</ValidateAllParameters>
+    </Midl>
+    <ClCompile>
+      <AdditionalIncludeDirectories>./;../;../../;../../../;../../../include;../../../sampler;../../../sampler/cpp;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <PreprocessorDefinitions>WIN32;_WINDOWS;NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <RuntimeLibrary>MultiThreaded</RuntimeLibrary>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <WarningLevel>Level3</WarningLevel>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <SDLCheck>true</SDLCheck>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <Culture>0x0409</Culture>
+      <AdditionalIncludeDirectories>$(IntDir);%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Link>
+      <AdditionalLibraryDirectories>..\..\..\bin;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <SubSystem>Windows</SubSystem>
+      <OptimizeReferences>true</OptimizeReferences>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <TargetMachine>MachineX86</TargetMachine>
+    </Link>
+    <Manifest>
+      <EnableDpiAwareness>false</EnableDpiAwareness>
+    </Manifest>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='ReleaseMT|x64'">
+    <Midl>
+      <PreprocessorDefinitions>NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <MkTypLibCompatible>false</MkTypLibCompatible>
+      <TargetEnvironment>X64</TargetEnvironment>
+    </Midl>
+    <ClCompile>
+      <AdditionalIncludeDirectories>./;../;../../;../../../;../../../include;../../../sampler;../../../sampler/cpp;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <PreprocessorDefinitions>WIN32;_WINDOWS;NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <RuntimeLibrary>MultiThreaded</RuntimeLibrary>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <WarningLevel>Level3</WarningLevel>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <SDLCheck>true</SDLCheck>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <Culture>0x0409</Culture>
+      <AdditionalIncludeDirectories>$(IntDir);%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Link>
+      <AdditionalLibraryDirectories>..\..\..\bin;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <SubSystem>Windows</SubSystem>
+      <OptimizeReferences>true</OptimizeReferences>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <TargetMachine>MachineX64</TargetMachine>
+    </Link>
+    <Manifest>
+      <EnableDpiAwareness>false</EnableDpiAwareness>
+    </Manifest>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClCompile Include="..\..\..\sampler\cpp\app\g2app_frame_relay.cpp" />
+    <ClCompile Include="..\..\..\sampler\cpp\g2client_decoder.cpp" />
+    <ClCompile Include="..\..\..\sampler\cpp\g2client_device_info.cpp" />
+    <ClCompile Include="..\..\..\sampler\cpp\g2client_dualaudio.cpp" />
+    <ClCompile Include="..\..\..\sampler\cpp\g2client_fen.cpp" />
+    <ClCompile Include="..\..\..\sampler\cpp\g2client_platform.cpp" />
+    <ClCompile Include="..\..\..\sampler\cpp\g2client_search.cpp" />
+    <ClCompile Include="..\..\..\sampler\cpp\g2client_search_g2.cpp" />
+    <ClCompile Include="..\..\..\sampler\cpp\g2client_status.cpp" />
+    <ClCompile Include="..\..\..\sampler\cpp\g2client_watch.cpp" />
+    <ClCompile Include="..\connective\connective_audio.cpp" />
+    <ClCompile Include="..\connective\connective_camera_list.cpp" />
+    <ClCompile Include="..\connective\connective_connection.cpp" />
+    <ClCompile Include="..\connective\connective_find.cpp" />
+    <ClCompile Include="..\connective\connective_search.cpp" />
+    <ClCompile Include="..\connective\connective_search_g2.cpp" />
+    <ClCompile Include="..\connective\connective_status.cpp" />
+    <ClCompile Include="..\connective\connective_watch.cpp" />
+    <ClCompile Include="..\control\device_tree.cpp" />
+    <ClCompile Include="..\control\drag_drop_impl.cpp" />
+    <ClCompile Include="..\control\drop_target.cpp" />
+    <ClCompile Include="..\control\event\event_condition_dlg.cpp" />
+    <ClCompile Include="..\control\event\event_list_ctrl.cpp" />
+    <ClCompile Include="..\control\message_box.cpp" />
+    <ClCompile Include="..\control\play\calendar_dlg.cpp" />
+    <ClCompile Include="..\control\play\clip_copy_dlg.cpp" />
+    <ClCompile Include="..\control\play\clip_copy_password_dlg.cpp" />
+    <ClCompile Include="..\control\play\search_condition_dlg.cpp" />
+    <ClCompile Include="..\control\play\search_condition_event_ctrl.cpp" />
+    <ClCompile Include="..\control\play\search_condition_text_in_ctrl.cpp" />
+    <ClCompile Include="..\control\play\search_event_list.cpp" />
+    <ClCompile Include="..\control\play\search_event_progress.cpp" />
+    <ClCompile Include="..\control\play\search_g2_condition_dlg.cpp" />
+    <ClCompile Include="..\control\play\search_g2_condition_event_ctrl.cpp" />
+    <ClCompile Include="..\control\play\search_g2_condition_text_in_ctrl.cpp" />
+    <ClCompile Include="..\control\play\search_g2_event_list.cpp" />
+    <ClCompile Include="..\control\play\select_external_tango_dlg.cpp" />
+    <ClCompile Include="..\control\play\select_scope_dlg.cpp" />
+    <ClCompile Include="..\control\play\select_segment_dlg.cpp" />
+    <ClCompile Include="..\control\play\time_goto_dlg.cpp" />
+    <ClCompile Include="..\control\play\time_table_base.cpp" />
+    <ClCompile Include="..\control\play\time_table_hour.cpp" />
+    <ClCompile Include="..\control\play\time_table_minute.cpp" />
+    <ClCompile Include="..\control\play\time_table_minute_g2.cpp" />
+    <ClCompile Include="..\control\play\time_table_minute_idr.cpp" />
+    <ClCompile Include="..\control\ptz\ptz_advanced_dlg.cpp" />
+    <ClCompile Include="..\control\ptz\ptz_preset_dlg.cpp" />
+    <ClCompile Include="..\control\status\status_dlg.cpp" />
+    <ClCompile Include="..\device\device_info_dlg.cpp" />
+    <ClCompile Include="..\device\device_info_manager.cpp" />
+    <ClCompile Include="..\G2Client.cpp" />
+    <ClCompile Include="..\G2ClientDoc.cpp" />
+    <ClCompile Include="..\G2ClientSide.cpp" />
+    <ClCompile Include="..\G2ClientView.cpp" />
+    <ClCompile Include="..\MainFrm.cpp" />
+    <ClCompile Include="..\panel\controller\controller_search.cpp" />
+    <ClCompile Include="..\panel\controller\controller_search_g2.cpp" />
+    <ClCompile Include="..\panel\controller\controller_watch.cpp" />
+    <ClCompile Include="..\panel\panel_controller.cpp" />
+    <ClCompile Include="..\panel\panel_device_tree.cpp" />
+    <ClCompile Include="..\panel\panel_instant_event.cpp" />
+    <ClCompile Include="..\panel\panel_screen.cpp" />
+    <ClCompile Include="..\panel\splitter_wnd.cpp" />
+    <ClCompile Include="..\screen\camera_view.cpp" />
+    <ClCompile Include="..\screen\frame_buffer_manager.cpp" />
+    <ClCompile Include="..\screen\frame_buffer\buffer_queue_play.cpp" />
+    <ClCompile Include="..\screen\frame_buffer\frame_buffer.cpp" />
+    <ClCompile Include="..\screen\frame_buffer\frame_buffer_search.cpp" />
+    <ClCompile Include="..\screen\frame_buffer\frame_buffer_search_g2.cpp" />
+    <ClCompile Include="..\screen\frame_buffer\frame_buffer_watch.cpp" />
+    <ClCompile Include="..\screen\frame_buffer\frame_element.cpp" />
+    <ClCompile Include="..\screen\painter\layer_osd.cpp" />
+    <ClCompile Include="..\screen\painter\painter.cpp" />
+    <ClCompile Include="..\screen\screen_actuator.cpp" />
+    <ClCompile Include="..\screen\screen_common.cpp" />
+    <ClCompile Include="..\screen\screen_drop_target.cpp" />
+    <ClCompile Include="..\screen\screen_formatter.cpp" />
+    <ClCompile Include="..\screen\screen_view.cpp" />
+    <ClCompile Include="..\screen\text_in\text_in_queue.cpp" />
+    <ClCompile Include="..\search\search_data.cpp" />
+    <ClCompile Include="..\search\search_data_manager.cpp" />
+    <ClCompile Include="..\search\search_date_info.cpp" />
+    <ClCompile Include="..\search\search_minute_info.cpp" />
+    <ClCompile Include="..\stdafx.cpp">
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='DebugMT|Win32'">Create</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='DebugMT|x64'">Create</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">Create</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Create</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='ReleaseMT|Win32'">Create</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='ReleaseMT|x64'">Create</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">Create</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Create</PrecompiledHeader>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="..\..\..\include\g2_decoder.h" />
+    <ClInclude Include="..\..\..\include\g2_define.h" />
+    <ClInclude Include="..\..\..\include\g2_define_decoder.h" />
+    <ClInclude Include="..\..\..\include\g2_define_device_info.h" />
+    <ClInclude Include="..\..\..\include\g2_define_fen.h" />
+    <ClInclude Include="..\..\..\include\g2_define_live.h" />
+    <ClInclude Include="..\..\..\include\g2_define_main.h" />
+    <ClInclude Include="..\..\..\include\g2_define_play.h" />
+    <ClInclude Include="..\..\..\include\g2_define_search.h" />
+    <ClInclude Include="..\..\..\include\g2_define_search_g2.h" />
+    <ClInclude Include="..\..\..\include\g2_define_status.h" />
+    <ClInclude Include="..\..\..\include\g2_define_watch.h" />
+    <ClInclude Include="..\..\..\include\g2_device_info.h" />
+    <ClInclude Include="..\..\..\include\g2_dualaudio.h" />
+    <ClInclude Include="..\..\..\include\g2_foundation.h" />
+    <ClInclude Include="..\..\..\include\g2_main.h" />
+    <ClInclude Include="..\..\..\include\g2_search.h" />
+    <ClInclude Include="..\..\..\include\g2_search_g2.h" />
+    <ClInclude Include="..\..\..\include\g2_status.h" />
+    <ClInclude Include="..\..\..\include\g2_watch.h" />
+    <ClInclude Include="..\..\..\sampler\cpp\app\g2app_frame_relay.h" />
+    <ClInclude Include="..\..\..\sampler\cpp\app\g2app_frame_relay_listener.h" />
+    <ClInclude Include="..\..\..\sampler\cpp\g2client_decoder.h" />
+    <ClInclude Include="..\..\..\sampler\cpp\g2client_device_info.h" />
+    <ClInclude Include="..\..\..\sampler\cpp\g2client_device_info_listener.h" />
+    <ClInclude Include="..\..\..\sampler\cpp\g2client_dualaudio.h" />
+    <ClInclude Include="..\..\..\sampler\cpp\g2client_dualaudio_listener.h" />
+    <ClInclude Include="..\..\..\sampler\cpp\g2client_fen.h" />
+    <ClInclude Include="..\..\..\sampler\cpp\g2client_fen_listener.h" />
+    <ClInclude Include="..\..\..\sampler\cpp\g2client_platform.h" />
+    <ClInclude Include="..\..\..\sampler\cpp\g2client_search.h" />
+    <ClInclude Include="..\..\..\sampler\cpp\g2client_search_g2.h" />
+    <ClInclude Include="..\..\..\sampler\cpp\g2client_search_g2_listener.h" />
+    <ClInclude Include="..\..\..\sampler\cpp\g2client_search_g2_listener_saver.h" />
+    <ClInclude Include="..\..\..\sampler\cpp\g2client_search_g2_listener_sole.h" />
+    <ClInclude Include="..\..\..\sampler\cpp\g2client_search_listener.h" />
+    <ClInclude Include="..\..\..\sampler\cpp\g2client_search_listener_saver.h" />
+    <ClInclude Include="..\..\..\sampler\cpp\g2client_status.h" />
+    <ClInclude Include="..\..\..\sampler\cpp\g2client_status_listener.h" />
+    <ClInclude Include="..\..\..\sampler\cpp\g2client_watch.h" />
+    <ClInclude Include="..\..\..\sampler\cpp\g2client_watch_listener.h" />
+    <ClInclude Include="..\..\..\sampler\cpp\utility\g2channels.h" />
+    <ClInclude Include="..\..\..\sampler\cpp\utility\g2lock.h" />
+    <ClInclude Include="..\..\..\sampler\cpp\utility\g2looper.h" />
+    <ClInclude Include="..\..\..\sampler\cpp\utility\g2retention_bit.h" />
+    <ClInclude Include="..\..\..\sampler\cpp\utility\g2utility.h" />
+    <ClInclude Include="..\common\client_define.h" />
+    <ClInclude Include="..\common\client_functional.h" />
+    <ClInclude Include="..\common\client_validate.h" />
+    <ClInclude Include="..\common\event_functional.h" />
+    <ClInclude Include="..\common\user_message.h" />
+    <ClInclude Include="..\connective\connective_camera_map.h" />
+    <ClInclude Include="..\connective\connective_find.h" />
+    <ClInclude Include="..\connective\connective_host_list.h" />
+    <ClInclude Include="..\control\device_tree.h" />
+    <ClInclude Include="..\control\drag_drop_impl.h" />
+    <ClInclude Include="..\control\drop_target.h" />
+    <ClInclude Include="..\control\event\event_condition_dlg.h" />
+    <ClInclude Include="..\control\event\event_list_ctrl.h" />
+    <ClInclude Include="..\control\message_box.h" />
+    <ClInclude Include="..\control\play\calendar_dlg.h" />
+    <ClInclude Include="..\control\play\clip_copy_dlg.h" />
+    <ClInclude Include="..\control\play\clip_copy_password_dlg.h" />
+    <ClInclude Include="..\control\play\listener\listener_search_event_list.h" />
+    <ClInclude Include="..\control\play\listener\listener_search_g2_event_list.h" />
+    <ClInclude Include="..\control\play\listener\listener_time_table.h" />
+    <ClInclude Include="..\control\play\search_condition_dlg.h" />
+    <ClInclude Include="..\control\play\search_condition_event_ctrl.h" />
+    <ClInclude Include="..\control\play\search_condition_text_in_ctrl.h" />
+    <ClInclude Include="..\control\play\search_event_list.h" />
+    <ClInclude Include="..\control\play\search_event_progress.h" />
+    <ClInclude Include="..\control\play\search_g2_condition_dlg.h" />
+    <ClInclude Include="..\control\play\search_g2_condition_event_ctrl.h" />
+    <ClInclude Include="..\control\play\search_g2_condition_text_in_ctrl.h" />
+    <ClInclude Include="..\control\play\search_g2_event_list.h" />
+    <ClInclude Include="..\control\play\select_external_tango_dlg.h" />
+    <ClInclude Include="..\control\play\select_scope_dlg.h" />
+    <ClInclude Include="..\control\play\select_segment_dlg.h" />
+    <ClInclude Include="..\control\play\time_goto_dlg.h" />
+    <ClInclude Include="..\control\play\time_table_base.h" />
+    <ClInclude Include="..\control\play\time_table_hour.h" />
+    <ClInclude Include="..\control\play\time_table_minute.h" />
+    <ClInclude Include="..\control\play\time_table_minute_g2.h" />
+    <ClInclude Include="..\control\play\time_table_minute_idr.h" />
+    <ClInclude Include="..\control\ptz\ptz_advanced_dlg.h" />
+    <ClInclude Include="..\control\ptz\ptz_preset_dlg.h" />
+    <ClInclude Include="..\control\status\status_dlg.h" />
+    <ClInclude Include="..\device\device_info_dlg.h" />
+    <ClInclude Include="..\device\device_info_manager.h" />
+    <ClInclude Include="..\device\device_info_repository.h" />
+    <ClInclude Include="..\G2Client.h" />
+    <ClInclude Include="..\G2ClientDoc.h" />
+    <ClInclude Include="..\G2ClientSide.h" />
+    <ClInclude Include="..\G2ClientView.h" />
+    <ClInclude Include="..\MainFrm.h" />
+    <ClInclude Include="..\panel\controller\controller_base.h" />
+    <ClInclude Include="..\panel\controller\controller_search.h" />
+    <ClInclude Include="..\panel\controller\controller_search_g2.h" />
+    <ClInclude Include="..\panel\controller\controller_watch.h" />
+    <ClInclude Include="..\panel\panel_controller.h" />
+    <ClInclude Include="..\panel\panel_device_tree.h" />
+    <ClInclude Include="..\panel\panel_instant_event.h" />
+    <ClInclude Include="..\panel\panel_screen.h" />
+    <ClInclude Include="..\panel\splitter_wnd.h" />
+    <ClInclude Include="..\Resource.h" />
+    <ClInclude Include="..\screen\camera_view.h" />
+    <ClInclude Include="..\screen\frame_buffer_manager.h" />
+    <ClInclude Include="..\screen\frame_buffer\buffer_queue_play.h" />
+    <ClInclude Include="..\screen\frame_buffer\frame_buffer.h" />
+    <ClInclude Include="..\screen\frame_buffer\frame_buffer_search.h" />
+    <ClInclude Include="..\screen\frame_buffer\frame_buffer_search_g2.h" />
+    <ClInclude Include="..\screen\frame_buffer\frame_buffer_watch.h" />
+    <ClInclude Include="..\screen\frame_buffer\frame_element.h" />
+    <ClInclude Include="..\screen\painter\layer_osd.h" />
+    <ClInclude Include="..\screen\painter\painter.h" />
+    <ClInclude Include="..\screen\screen_actuator.h" />
+    <ClInclude Include="..\screen\screen_actuator_listener.h" />
+    <ClInclude Include="..\screen\screen_common.h" />
+    <ClInclude Include="..\screen\screen_drop_target.h" />
+    <ClInclude Include="..\screen\screen_formatter.h" />
+    <ClInclude Include="..\screen\screen_listener.h" />
+    <ClInclude Include="..\screen\screen_view.h" />
+    <ClInclude Include="..\screen\text_in\text_in_queue.h" />
+    <ClInclude Include="..\search\search_common.h" />
+    <ClInclude Include="..\search\search_data.h" />
+    <ClInclude Include="..\search\search_data_manager.h" />
+    <ClInclude Include="..\search\search_date_info.h" />
+    <ClInclude Include="..\search\search_minute_info.h" />
+    <ClInclude Include="..\stdafx.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="..\..\..\sampler\cpp\utility\g2channels.inl" />
+    <None Include="..\..\..\sampler\cpp\utility\g2looper.inl" />
+    <None Include="..\connective\connective_camera_map.inl" />
+    <None Include="..\connective\connective_host_list.inl" />
+    <None Include="..\ReadMe.txt" />
+    <None Include="..\res\tester_cpp_ras.ico" />
+    <None Include="..\res\tester_cpp_ras.rc2" />
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="..\tester_cpp_ras.rc" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+  <ProjectExtensions>
+    <VisualStudio>
+      <UserProperties RESOURCE_FILE="G2Client.rc" />
+    </VisualStudio>
+  </ProjectExtensions>
+</Project>

@@ -1,0 +1,6 @@
+C:\Users\GIUSEPPE\Downloads\GDK-RAS-x64-6.2.0.1-231115\6.2.0\sampler\Testing\obj\x64\Debug\G2Sampler.csproj.AssemblyReference.cache
+C:\Users\GIUSEPPE\Downloads\GDK-RAS-x64-6.2.0.1-231115\6.2.0\sampler\Testing\obj\x64\Debug\G2Sampler.csproj.CoreCompileInputs.cache
+C:\Users\GIUSEPPE\Downloads\GDK-RAS-x64-6.2.0.1-231115\6.2.0\bin\G2Sampler.exe
+C:\Users\GIUSEPPE\Downloads\GDK-RAS-x64-6.2.0.1-231115\6.2.0\bin\G2Sampler.pdb
+C:\Users\GIUSEPPE\Downloads\GDK-RAS-x64-6.2.0.1-231115\6.2.0\sampler\Testing\obj\x64\Debug\G2Sampler.exe
+C:\Users\GIUSEPPE\Downloads\GDK-RAS-x64-6.2.0.1-231115\6.2.0\sampler\Testing\obj\x64\Debug\G2Sampler.pdb

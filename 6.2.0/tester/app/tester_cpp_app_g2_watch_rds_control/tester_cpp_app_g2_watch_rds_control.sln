@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.30413.136
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "tester_cpp_app_g2_watch_rds_control", "tester_cpp_app_g2_watch_rds_control.vcxproj", "{2CD3D197-05C0-45A9-8A80-C3A71BA1044D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Win32 = Debug|Win32
+		Release|Win32 = Release|Win32
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{2CD3D197-05C0-45A9-8A80-C3A71BA1044D}.Debug|Win32.ActiveCfg = Debug|Win32
+		{2CD3D197-05C0-45A9-8A80-C3A71BA1044D}.Debug|Win32.Build.0 = Debug|Win32
+		{2CD3D197-05C0-45A9-8A80-C3A71BA1044D}.Release|Win32.ActiveCfg = Release|Win32
+		{2CD3D197-05C0-45A9-8A80-C3A71BA1044D}.Release|Win32.Build.0 = Release|Win32
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {0AD210BF-2953-4AC5-BE91-AF4471FA0972}
+	EndGlobalSection
+EndGlobal

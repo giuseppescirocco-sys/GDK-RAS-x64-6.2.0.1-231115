@@ -1,0 +1,77 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="GDK">
+      <UniqueIdentifier>{6d2731b2-244c-4c19-8828-eedb2b23771d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="GDK\include">
+      <UniqueIdentifier>{13a2ae58-e3a3-492f-811c-61e7779356af}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="GDK\sampler">
+      <UniqueIdentifier>{4423c4e7-d60e-4da7-98b6-d1f75e2b137b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="GDK\utility">
+      <UniqueIdentifier>{03406a00-f625-46a8-9ed9-2749b8a052db}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="stdafx.h" />
+    <ClInclude Include="..\..\..\..\include\g2_define.h">
+      <Filter>GDK\include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\include\g2_define_main.h">
+      <Filter>GDK\include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\include\g2_define_search_g2.h">
+      <Filter>GDK\include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\include\g2_foundation.h">
+      <Filter>GDK\include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\include\g2_main.h">
+      <Filter>GDK\include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\include\g2_search_g2.h">
+      <Filter>GDK\include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\sampler\cpp\g2client_search_g2.h">
+      <Filter>GDK\sampler</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\sampler\cpp\g2client_search_g2_listener.h">
+      <Filter>GDK\sampler</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\sampler\cpp\g2client_search_g2_listener_saver.h">
+      <Filter>GDK\sampler</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\sampler\cpp\utility\g2channels.h">
+      <Filter>GDK\utility</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\sampler\cpp\utility\g2lock.h">
+      <Filter>GDK\utility</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\sampler\cpp\utility\g2looper.h">
+      <Filter>GDK\utility</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\sampler\cpp\utility\g2retention_bit.h">
+      <Filter>GDK\utility</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\sampler\cpp\utility\g2utility.h">
+      <Filter>GDK\utility</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="stdafx.cpp" />
+    <ClCompile Include="tester_app_textin_clip_saver.cpp" />
+    <ClCompile Include="..\..\..\..\sampler\cpp\g2client_search_g2.cpp">
+      <Filter>GDK\sampler</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="..\..\..\..\sampler\cpp\utility\g2channels.inl">
+      <Filter>GDK\utility</Filter>
+    </None>
+    <None Include="..\..\..\..\sampler\cpp\utility\g2looper.inl">
+      <Filter>GDK\utility</Filter>
+    </None>
+  </ItemGroup>
+</Project>
